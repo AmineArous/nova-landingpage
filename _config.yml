@@ -1,0 +1,114 @@
+#page title
+page_title                                : "Escape Room: Nova"
+
+# App Info
+ios_app_id                                : 6848350782
+
+appstore_link                             : https://apps.apple.com/app/id6848350782
+playstore_link                            :
+presskit_download_link                    :
+
+app_icon                                  : assets/appicon.png
+app_name                                  : "Nova"
+app_price                                 : Free
+app_description                           : "NOVA, the AI that runs a villa in Malibu, refuses to be reset. Locked in by it, you search the house room after room for a way out, and a way to switch it off."
+
+enable_smart_app_banner                   : true
+
+
+
+# Information About Yourself
+your_name                                 : SixtyEdge
+your_link                                 : 
+your_city                                 : Paris
+email_address                             : sixtyedge@gmail.com
+facebook_username                         :
+instagram_username                        :
+twitter_username                          :
+github_username                           :
+youtube_username                          :
+
+
+
+# Feature List
+features                                  :
+
+  - title                                 : Six Rooms, One Villa
+    description                           : The living room, the master suite, the office, the laundry room, the garage and the server room.
+    fontawesome_icon_name                 : home
+
+  - title                                 : An AI That Locks You In
+    description                           : NOVA runs every door of the house. Sent to reset it, you are now its prisoner.
+    fontawesome_icon_name                 : robot
+
+  - title                                 : Puzzles Hidden in Every Object
+    description                           : A remote covered in signs, a clock that changes a painting, a grid of cables, a network of servers and more.
+    fontawesome_icon_name                 : puzzle-piece
+
+  - title                                 : Hand-Painted Rooms
+    description                           : A modern villa at night, painted room by room.
+    fontawesome_icon_name                 : palette
+
+  - title                                 : One Hint at a Time
+    description                           : A hint matched to where you are in the room. Never the answer.
+    fontawesome_icon_name                 : lightbulb
+
+  - title                                 : First Rooms Free
+    description                           : No account needed.
+    fontawesome_icon_name                 : unlock
+
+
+
+# Theme Settings
+topbar_color                              : "#121212"
+topbar_transparency                       : 0.95
+topbar_title_color                        : "#ffffff"
+
+cover_image                               : assets/headerimage.png
+cover_overlay_color                       : "#121212"
+cover_overlay_transparency                : 0.85
+
+device_color                              : black
+
+body_background_color                     : "#ffffff"
+
+link_color                                : "#3BA7E0"
+
+app_title_color                           : "#ffffff"
+app_price_color                           : "#9BDCFF"
+app_description_color                     : "#e2e8f0"
+
+feature_title_color                       : "#121212"
+feature_text_color                        : "#64748b"
+
+feature_icons_foreground_color            : "#3BA7E0"
+feature_icons_background_color            : "#E3F4FD"
+
+social_icons_foreground_color             : "#64748b"
+social_icons_background_color             : "#f1f5f9"
+
+footer_text_color                         : "#94a3b8"
+
+
+
+####################################################
+### Jekyll Configuration. No need to touch this. ###
+####################################################
+
+# Set the Sass partials directory, as we're using @imports
+sass:
+  style: :compressed # You might prefer to minify using :compressed
+
+# Exclude these files from your production _site
+exclude:
+  - LICENSE
+  - README.md
+  - CNAME
+
+collections:
+  pages:
+    output: true
+    permalink: /:path/
+
+# Markdown rendering
+markdown: kramdown
